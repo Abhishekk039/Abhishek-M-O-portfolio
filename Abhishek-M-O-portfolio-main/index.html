@@ -1,0 +1,2017 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhishek M O | Software Engineer &amp; AI Systems Developer</title>
+  <meta name="description"
+    content="Portfolio of Abhishek M O - B.Tech CSE (KTU, 2026) &amp; Java Full Stack Development Trainee in Bengaluru. Specializing in Java 17, Spring Boot, React.js, Node.js, RAG, and Model Context Protocol (MCP).">
+  <meta property="og:title" content="Abhishek M O | Software Engineer &amp; AI Systems Developer">
+  <meta property="og:description"
+    content="Java Full Stack &amp; AI Systems portfolio featuring Enterprise HRMS, RAG Legal Drafting, Classroom Voice Analytics, and MCP Threat Detection.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='22' fill='%2360a5fa'%3E%26lt;AM/%26gt;%3C/text%3E%3C/svg%3E">
+
+  <!-- Modern Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Neural Node Canvas, Architectural Grid, Grain & Ambient Glows -->
+  <canvas class="neural-canvas" id="neuralCanvas" aria-hidden="true"></canvas>
+  <div class="tech-grid-bg" aria-hidden="true"></div>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--1" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow--2" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- SITE HEADER / NAVBAR -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <div class="header-brand-group">
+        <a href="#top" class="header-brand" aria-label="Abhishek M O Home">
+          <span class="brand-badge">&lt;AM/&gt;</span>
+          <span class="brand-text">Abhishek <strong>M O</strong></span>
+        </a>
+        <span class="header-telemetry" id="headerTelemetry" aria-live="polite">
+          <span class="telemetry-dot" id="telemetryDot"></span>
+          <span class="telemetry-code" id="activeSectionCode">BOOT</span>
+          <span class="telemetry-msg" id="activePacketMsg">Initializing Engineer Profile</span>
+        </span>
+      </div>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Main Navigation">
+        <a href="#about" class="nav-link"><span class="nav-idx">01</span>About</a>
+        <a href="#skills" class="nav-link"><span class="nav-idx">02</span>Skills</a>
+        <a href="#work" class="nav-link"><span class="nav-idx">03</span>Projects</a>
+        <a href="#focus" class="nav-link"><span class="nav-idx">04</span>Experience</a>
+        <a href="#contact" class="nav-link"><span class="nav-idx">05</span>Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Navbar Resume Pill (View + Download) -->
+        <div class="nav-resume-group" role="group" aria-label="Resume actions">
+          <button type="button" class="nav-resume-view" id="navViewResumeBtn" title="View Resume">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+            </svg>
+            <span>View Resume</span>
+          </button>
+          <a href="Abhishek.M_O.pdf" download="Abhishek_MO_Resume.pdf" class="nav-resume-dl" id="navDownloadResumeLink"
+            aria-label="Download Resume PDF" title="Download Resume PDF">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Command Palette Trigger -->
+        <button type="button" class="cmd-trigger" id="cmdTrigger" aria-label="Open quick command palette"
+          title="Quick Navigation (Ctrl+K)">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="4 17 10 11 4 5"></polyline>
+            <line x1="12" y1="19" x2="20" y2="19"></line>
+          </svg>
+          <kbd class="cmd-kbd">⌘K</kbd>
+        </button>
+
+        <!-- Theme Switcher Toggle -->
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light theme"
+          title="Toggle Light / Dark Theme">
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav"
+          aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Live Scroll Progress Hairline -->
+    <div class="header-progress-track" aria-hidden="true">
+      <div class="header-progress-fill" id="headerProgressFill"></div>
+    </div>
+  </header>
+
+  <!-- ARTICULATED CENTIPEDE NAVIGATION RAIL -->
+  <aside class="centipede-nav" id="centipedeNav" aria-label="Section Spine Navigation">
+    <div class="centipede-chassis">
+      <!-- Centipede Antennae / Head Sensor -->
+      <div class="centipede-head" aria-hidden="true">
+        <span class="antenna antenna--left"></span>
+        <span class="antenna antenna--right"></span>
+        <span class="head-sensor"></span>
+      </div>
+
+      <!-- Spine Conduit Track (SVG Data Packet Journey) -->
+      <div class="centipede-spine" aria-hidden="true">
+        <svg class="centipede-spine-svg" viewBox="0 0 12 200" preserveAspectRatio="none">
+          <line x1="6" y1="0" x2="6" y2="200" class="spine-bg-line"></line>
+          <line x1="6" y1="0" x2="6" y2="200" class="spine-active-line" id="centipedeSvgLine"></line>
+        </svg>
+        <div class="centipede-spine-fill" id="centipedeSpineFill"></div>
+        <div class="centipede-packet" id="centipedePacket"></div>
+      </div>
+
+      <!-- Articulated Body Segments -->
+      <nav class="centipede-segments" aria-label="Page sections">
+        <a href="#top" class="c-segment is-active" data-section="top" data-index="0" aria-label="Jump to Overview">
+          <span class="c-legs c-legs--left" aria-hidden="true"><i></i><i></i></span>
+          <span class="c-node">
+            <span class="c-node-core"></span>
+            <span class="c-node-code">00</span>
+          </span>
+          <span class="c-legs c-legs--right" aria-hidden="true"><i></i><i></i></span>
+          <span class="c-tooltip"><span class="c-tip-idx">00</span> Overview</span>
+        </a>
+
+        <a href="#about" class="c-segment" data-section="about" data-index="1" aria-label="Jump to About">
+          <span class="c-legs c-legs--left" aria-hidden="true"><i></i><i></i></span>
+          <span class="c-node">
+            <span class="c-node-core"></span>
+            <span class="c-node-code">01</span>
+          </span>
+          <span class="c-legs c-legs--right" aria-hidden="true"><i></i><i></i></span>
+          <span class="c-tooltip"><span class="c-tip-idx">01</span> About</span>
+        </a>
+
+        <a href="#skills" class="c-segment" data-section="skills" data-index="2" aria-label="Jump to Skills">
+          <span class="c-legs c-legs--left" aria-hidden="true"><i></i><i></i></span>
+          <span class="c-node">
+            <span class="c-node-core"></span>
+            <span class="c-node-code">02</span>
+          </span>
+          <span class="c-legs c-legs--right" aria-hidden="true"><i></i><i></i></span>
+          <span class="c-tooltip"><span class="c-tip-idx">02</span> Skills</span>
+        </a>
+
+        <a href="#work" class="c-segment" data-section="work" data-index="3" aria-label="Jump to Projects">
+          <span class="c-legs c-legs--left" aria-hidden="true"><i></i><i></i></span>
+          <span class="c-node">
+            <span class="c-node-core"></span>
+            <span class="c-node-code">03</span>
+          </span>
+          <span class="c-legs c-legs--right" aria-hidden="true"><i></i><i></i></span>
+          <span class="c-tooltip"><span class="c-tip-idx">03</span> Projects</span>
+        </a>
+
+        <a href="#focus" class="c-segment" data-section="focus" data-index="4"
+          aria-label="Jump to Experience and Education">
+          <span class="c-legs c-legs--left" aria-hidden="true"><i></i><i></i></span>
+          <span class="c-node">
+            <span class="c-node-core"></span>
+            <span class="c-node-code">04</span>
+          </span>
+          <span class="c-legs c-legs--right" aria-hidden="true"><i></i><i></i></span>
+          <span class="c-tooltip"><span class="c-tip-idx">04</span> Experience</span>
+        </a>
+
+        <a href="#contact" class="c-segment" data-section="contact" data-index="5" aria-label="Jump to Contact">
+          <span class="c-legs c-legs--left" aria-hidden="true"><i></i><i></i></span>
+          <span class="c-node">
+            <span class="c-node-core"></span>
+            <span class="c-node-code">05</span>
+          </span>
+          <span class="c-legs c-legs--right" aria-hidden="true"><i></i><i></i></span>
+          <span class="c-tooltip"><span class="c-tip-idx">05</span> Contact</span>
+        </a>
+      </nav>
+
+      <!-- Centipede Tail / Scroll Telemetry -->
+      <div class="centipede-tail" aria-hidden="true">
+        <span class="tail-cerci tail-cerci--left"></span>
+        <span class="tail-cerci tail-cerci--right"></span>
+        <span class="tail-pct" id="centipedeScrollPct">0%</span>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main">
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="top">
+      <div class="hero-container">
+
+        <!-- Left Hero Content -->
+        <div class="hero-content">
+          <!-- Availability & Build Tag -->
+          <div class="hero-status-row">
+            <div class="availability-pill">
+              <span class="status-pulse"></span>
+              <span>Bengaluru, India (Open to Relocation)</span>
+            </div>
+            <span class="build-stamp">SYS.v2026 // KTU CSE</span>
+          </div>
+
+          <p class="hero-greeting">&gt;_ Hello, World. I'm</p>
+          <h1 class="hero-name">Abhishek <span class="gradient-text">M O</span></h1>
+
+          <p class="hero-subtitle">
+            <span class="role-prefix">role :=</span>
+            <span class="role-cycler" id="roleCycler">Software Engineer</span><span class="terminal-cursor"
+              aria-hidden="true">_</span>
+          </p>
+
+          <p class="hero-statement">
+            Computer Science graduate (KTU, 2026) and Java Full Stack Development Trainee at JSpiders, Bengaluru.
+            Building scalable backend architectures in <strong>Java 17 &amp; Spring Boot</strong>, full-stack web apps,
+            and applied <strong>AI/LLM solutions</strong> with RAG and Model Context Protocol.
+          </p>
+
+          <!-- Quick Action Buttons -->
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">
+              <span>View Selected Work</span>
+              <svg viewBox="0 0 20 20" fill="currentColor" width="18" height="18" aria-hidden="true">
+                <path fill-rule="evenodd"
+                  d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"
+                  clip-rule="evenodd" />
+              </svg>
+            </a>
+            <button type="button" class="btn btn-outline" id="heroViewResumeBtn" title="Preview Resume">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              <span>View Resume</span>
+            </button>
+            <a href="Abhishek.M_O.pdf" download="Abhishek_MO_Resume.pdf" class="btn btn-outline"
+              id="heroDownloadResumeLink" title="Download Resume PDF">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <button type="button" class="btn-icon" id="copyEmailBtn" data-email="moabhishek039@gmail.com"
+              aria-label="Copy Email Address" title="Copy Email (moabhishek039@gmail.com)">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+            </button>
+            <a href="https://github.com/Abhishekk039" target="_blank" rel="noopener noreferrer" class="btn-icon"
+              aria-label="GitHub Profile" title="GitHub">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/abhishek-m-o/" target="_blank" rel="noopener noreferrer"
+              class="btn-icon" aria-label="LinkedIn Profile" title="LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Hero Metrics Bar -->
+          <div class="hero-stats">
+            <div class="stat-card">
+              <span class="stat-num">05+</span>
+              <span class="stat-label">Full-Stack &amp; AI Projects</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">KTU '26</span>
+              <span class="stat-label">B.Tech CSE Graduate</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-num">JSpiders</span>
+              <span class="stat-label">Java Full-Stack Trainee</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Hero Profile Card with HUD Telemetry -->
+        <div class="hero-visual">
+          <div class="profile-card-wrapper" id="profileTiltCard">
+            <!-- Decorative Glow Rings -->
+            <div class="card-glow" aria-hidden="true"></div>
+
+            <!-- HUD Registration Brackets -->
+            <span class="hud-corner hud-corner--tl" aria-hidden="true"></span>
+            <span class="hud-corner hud-corner--tr" aria-hidden="true"></span>
+            <span class="hud-corner hud-corner--bl" aria-hidden="true"></span>
+            <span class="hud-corner hud-corner--br" aria-hidden="true"></span>
+
+            <div class="profile-card">
+              <!-- Top Telemetry Bar -->
+              <div class="profile-hud-bar">
+                <span class="hud-id">ID://ABHISHEK.MO</span>
+                <span class="hud-status"><i class="hud-dot"></i>ONLINE</span>
+              </div>
+
+              <div class="profile-image-container">
+                <img src="abhishek.jpeg" alt="Portrait of Abhishek M O - Software Engineer" class="profile-img"
+                  loading="eager">
+                <div class="image-gradient-overlay"></div>
+                <div class="image-scan-grid" aria-hidden="true"></div>
+
+                <!-- Floating Info Badge on Photo -->
+                <div class="profile-floating-tag">
+                  <span class="tag-dot"></span>
+                  <span>Software &amp; AI Engineer</span>
+                </div>
+              </div>
+
+              <div class="profile-card-footer">
+                <div class="profile-meta-row">
+                  <div>
+                    <span class="meta-title">Focus</span>
+                    <span class="meta-data">Backend &amp; AI Systems</span>
+                  </div>
+                  <div>
+                    <span class="meta-title">Protocol</span>
+                    <span class="meta-data">REST &bull; RAG &bull; MCP</span>
+                  </div>
+                  <div>
+                    <span class="meta-title">Base</span>
+                    <span class="meta-data">Bengaluru, IN</span>
+                  </div>
+                </div>
+
+                <div class="profile-code-pill">
+                  <span class="code-prompt">$</span>
+                  <code>java -jar abhishek-portfolio.jar --profile=prod</code>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TECH STACK TELEMETRY TICKER -->
+    <div class="tech-ticker" aria-label="Core Technologies">
+      <div class="tech-ticker-track">
+        <div class="tech-ticker-group">
+          <span class="ticker-item"><i class="ticker-dot"></i>JAVA 17</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>SPRING BOOT</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>SPRING SECURITY</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>HIBERNATE / JPA</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>FLYWAY</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>REACT.JS</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>NODE.JS &amp; EXPRESS</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>PYTHON &amp; FASTAPI</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>RAG PIPELINES</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>MODEL CONTEXT PROTOCOL (MCP)</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>MYSQL &amp; MONGODB</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>DOCKER &amp; JUNIT</span>
+        </div>
+        <div class="tech-ticker-group" aria-hidden="true">
+          <span class="ticker-item"><i class="ticker-dot"></i>JAVA 17</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>SPRING BOOT</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>SPRING SECURITY</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>HIBERNATE / JPA</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>FLYWAY</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>REACT.JS</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>NODE.JS &amp; EXPRESS</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>PYTHON &amp; FASTAPI</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>RAG PIPELINES</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>MODEL CONTEXT PROTOCOL (MCP)</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>MYSQL &amp; MONGODB</span>
+          <span class="ticker-item"><i class="ticker-dot"></i>DOCKER &amp; JUNIT</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <section class="section" id="about">
+      <div class="section-container">
+        <div class="section-head reveal">
+          <span class="section-tag">&lt;01 // ABOUT ME&gt;</span>
+          <h2 class="section-title">Engineering Reliable Code &amp; Intelligent Systems</h2>
+        </div>
+
+        <div class="about-layout">
+          <div class="about-bio reveal">
+            <p class="about-lead">
+              I am a Computer Science graduate dedicated to building reliable software systems, well-architected backend
+              APIs, and modern AI-driven solutions.
+            </p>
+            <div class="about-paragraphs">
+              <p>
+                My technical foundation is rooted in object-oriented programming, clean system design, data structures,
+                and algorithms in Java and Python. Through my degree at <strong>KTU, Kerala</strong> and hands-on Java
+                Full Stack training at <strong>JSpiders, Bengaluru</strong>, I have built database-backed applications
+                using <strong>Java 17, Spring Boot, Spring Security, Hibernate/JPA, Flyway, Node.js, MySQL, MongoDB, and
+                  React.js</strong>.
+              </p>
+              <p>
+                As generative AI transforms software engineering, I actively engineer real-world applications powered by
+                <strong>Large Language Models (LLMs), RAG (Retrieval-Augmented Generation) pipelines, and Anthropic's
+                  Model Context Protocol (MCP)</strong> to bridge intelligent models with actionable software workflows.
+              </p>
+            </div>
+
+            <!-- Highlights Checklist -->
+            <div class="about-highlights">
+              <div class="highlight-item spotlight-card">
+                <span class="highlight-icon">&#10003;</span>
+                <div>
+                  <strong>Backend Architecture:</strong> Robust REST APIs, authentication &amp; database optimization.
+                </div>
+              </div>
+              <div class="highlight-item spotlight-card">
+                <span class="highlight-icon">&#10003;</span>
+                <div>
+                  <strong>AI &amp; LLM Integration:</strong> Building practical agents, RAG workflows, and MCP tools.
+                </div>
+              </div>
+              <div class="highlight-item spotlight-card">
+                <span class="highlight-icon">&#10003;</span>
+                <div>
+                  <strong>Full-Stack Mastery:</strong> Seamless integration between modern React frontends and Spring
+                  services.
+                </div>
+              </div>
+              <div class="highlight-item spotlight-card">
+                <span class="highlight-icon">&#10003;</span>
+                <div>
+                  <strong>Quality &amp; Reliability:</strong> Test case design, manual verification, and automated
+                  quality assurance.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Developer Profile Terminal -->
+          <div class="about-sidebar reveal">
+            <div class="terminal-card">
+              <div class="terminal-header">
+                <div class="terminal-dots">
+                  <span class="dot dot--red"></span>
+                  <span class="dot dot--yellow"></span>
+                  <span class="dot dot--green"></span>
+                </div>
+                <div class="terminal-tabs" role="tablist" aria-label="Developer profile formats">
+                  <button type="button" class="terminal-tab is-active" data-tab="json" role="tab"
+                    aria-selected="true">profile.json</button>
+                  <button type="button" class="terminal-tab" data-tab="yaml" role="tab"
+                    aria-selected="false">system.yml</button>
+                  <button type="button" class="terminal-tab terminal-tab--cli" data-tab="cli" role="tab"
+                    aria-selected="false"><i class="cli-tab-dot" aria-hidden="true"></i>cli.sh</button>
+                </div>
+                <button type="button" class="terminal-copy-btn" id="copyTerminalBtn" title="Copy snippet">Copy</button>
+              </div>
+
+              <div class="terminal-panel is-active" data-panel="json">
+                <pre class="terminal-body"><code><span class="code-ln">01</span>{
+<span class="code-ln">02</span>  <span class="code-key">"name"</span>: <span class="code-str">"Abhishek M O"</span>,
+<span class="code-ln">03</span>  <span class="code-key">"location"</span>: <span class="code-str">"Bengaluru, India (Open to Relocation)"</span>,
+<span class="code-ln">04</span>  <span class="code-key">"degree"</span>: <span class="code-str">"B.Tech CSE — KTU, Kerala (2026)"</span>,
+<span class="code-ln">05</span>  <span class="code-key">"training"</span>: <span class="code-str">"Java Full Stack @ JSpiders"</span>,
+<span class="code-ln">06</span>  <span class="code-key">"primary_stack"</span>: [
+<span class="code-ln">07</span>    <span class="code-str">"Java 17"</span>, <span class="code-str">"Spring Boot"</span>,
+<span class="code-ln">08</span>    <span class="code-str">"React.js"</span>, <span class="code-str">"Node.js"</span>, <span class="code-str">"MySQL"</span>
+<span class="code-ln">09</span>  ],
+<span class="code-ln">10</span>  <span class="code-key">"ai_focus"</span>: [
+<span class="code-ln">11</span>    <span class="code-str">"LLMs"</span>, <span class="code-str">"RAG"</span>,
+<span class="code-ln">12</span>    <span class="code-str">"MCP Protocol"</span>, <span class="code-str">"Gemini API"</span>
+<span class="code-ln">13</span>  ],
+<span class="code-ln">14</span>  <span class="code-key">"status"</span>: <span class="code-str">"Open for SWE &amp; AI roles"</span>
+<span class="code-ln">15</span>}</code></pre>
+              </div>
+
+              <div class="terminal-panel" data-panel="yaml" hidden>
+                <pre
+                  class="terminal-body"><code><span class="code-ln">01</span><span class="code-key">engineer:</span> <span class="code-str">abhishek-m-o</span>
+<span class="code-ln">02</span><span class="code-key">runtime:</span>
+<span class="code-ln">03</span>  <span class="code-key">backend:</span> [<span class="code-str">Java 17</span>, <span class="code-str">Spring Boot</span>, <span class="code-str">Node.js</span>, <span class="code-str">FastAPI</span>]
+<span class="code-ln">04</span>  <span class="code-key">frontend:</span> [<span class="code-str">React.js</span>, <span class="code-str">Tailwind CSS</span>, <span class="code-str">Vite</span>]
+<span class="code-ln">05</span>  <span class="code-key">data:</span> [<span class="code-str">MySQL</span>, <span class="code-str">Oracle SQL</span>, <span class="code-str">MongoDB</span>, <span class="code-str">Flyway</span>]
+<span class="code-ln">06</span><span class="code-key">intelligence:</span>
+<span class="code-ln">07</span>  <span class="code-key">protocols:</span> [<span class="code-str">MCP</span>, <span class="code-str">REST</span>, <span class="code-str">JWT / Session Auth</span>]
+<span class="code-ln">08</span>  <span class="code-key">pipelines:</span> [<span class="code-str">RAG</span>, <span class="code-str">Audio AI</span>, <span class="code-str">NLP</span>]
+<span class="code-ln">09</span><span class="code-key">verification:</span>
+<span class="code-ln">10</span>  <span class="code-key">qa:</span> [<span class="code-str">JUnit</span>, <span class="code-str">Postman</span>, <span class="code-str">Manual &amp; Regression</span>]
+<span class="code-ln">11</span>  <span class="code-key">devops:</span> [<span class="code-str">Docker</span>, <span class="code-str">Maven</span>, <span class="code-str">Render</span>, <span class="code-str">Vercel</span>]
+<span class="code-ln">12</span><span class="code-key">availability:</span> <span class="code-str">true</span></code></pre>
+              </div>
+
+              <div class="terminal-panel cli-panel" data-panel="cli" hidden>
+                <div class="cli-quick-chips" aria-label="Quick CLI commands">
+                  <button type="button" class="cli-chip" data-cli="whoami">whoami</button>
+                  <button type="button" class="cli-chip" data-cli="projects">projects</button>
+                  <button type="button" class="cli-chip" data-cli="skills">skills</button>
+                  <button type="button" class="cli-chip" data-cli="experience">experience</button>
+                  <button type="button" class="cli-chip" data-cli="education">education</button>
+                  <button type="button" class="cli-chip" data-cli="contact">contact</button>
+                  <button type="button" class="cli-chip" data-cli="resume">resume</button>
+                  <button type="button" class="cli-chip" data-cli="github">github</button>
+                  <button type="button" class="cli-chip" data-cli="clear">clear</button>
+                </div>
+                <div class="cli-output" id="cliOutput" role="log" aria-live="polite">
+                  <div class="cli-line cli-line--banner">// ABHISHEK M O &mdash; ENGINEER SHELL v2.6 | STATUS: ONLINE
+                  </div>
+                  <div class="cli-line cli-line--muted">Type &quot;help&quot; or select a command chip above to inspect
+                    stack, projects, or credentials.</div>
+                  <div class="cli-line"><span class="cli-prompt-tag">abhishek@dev:~$</span> whoami</div>
+                  <div class="cli-line cli-line--out">Abhishek M O &bull; Software Engineer &amp; AI Systems Builder |
+                    B.Tech CSE (KTU, 2022&ndash;2026) | Java Full Stack Trainee @ JSpiders, Bengaluru</div>
+                </div>
+                <form class="cli-input-row" id="cliForm" autocomplete="off">
+                  <label for="cliInput" class="cli-prompt-tag">abhishek@dev:~$</label>
+                  <input type="text" id="cliInput" class="cli-input"
+                    placeholder="whoami | projects | skills | resume | github" aria-label="Interactive terminal input">
+                </form>
+              </div>
+
+              <div class="terminal-status-bar">
+                <span>UTF-8</span>
+                <span>LF</span>
+                <span class="t-status-ok"><i class="t-dot"></i>Ready</span>
+              </div>
+            </div>
+
+            <!-- ENGINEERING COMMAND CENTER -->
+            <div class="cmd-center-card spotlight-card" id="engineeringCommandCenter"
+              aria-label="Engineering Status System Overview">
+              <div class="cmd-center-head">
+                <span class="cmd-center-tag">ENGINEERING STATUS // SYSTEM OVERVIEW</span>
+                <span class="cmd-center-hint">Click row to inspect</span>
+              </div>
+              <div class="cmd-center-table" role="list">
+                <button type="button" class="cmd-center-row" data-cc-target="skills" data-cc-key="java" role="listitem">
+                  <span class="cc-comp">Java Development</span>
+                  <span class="cc-status cc-status--active"><i class="cc-dot"></i>ACTIVE</span>
+                </button>
+                <button type="button" class="cmd-center-row" data-cc-target="hrms" data-cc-key="spring" role="listitem">
+                  <span class="cc-comp">Spring Boot</span>
+                  <span class="cc-status cc-status--learning"><i class="cc-dot"></i>LEARNING</span>
+                </button>
+                <button type="button" class="cmd-center-row" data-cc-target="fullstack" data-cc-key="react"
+                  role="listitem">
+                  <span class="cc-comp">React Development</span>
+                  <span class="cc-status cc-status--active"><i class="cc-dot"></i>ACTIVE</span>
+                </button>
+                <button type="button" class="cmd-center-row" data-cc-target="ai" data-cc-key="ai" role="listitem">
+                  <span class="cc-comp">AI / RAG Integration</span>
+                  <span class="cc-status cc-status--impl"><i class="cc-dot"></i>IMPLEMENTED</span>
+                </button>
+                <button type="button" class="cmd-center-row" data-cc-target="db" data-cc-key="sql" role="listitem">
+                  <span class="cc-comp">SQL / Database</span>
+                  <span class="cc-status cc-status--active"><i class="cc-dot"></i>ACTIVE</span>
+                </button>
+                <button type="button" class="cmd-center-row" data-cc-target="github" data-cc-key="github"
+                  role="listitem">
+                  <span class="cc-comp">GitHub</span>
+                  <span class="cc-status cc-status--active"><i class="cc-dot"></i>CONNECTED</span>
+                </button>
+              </div>
+              <div class="cmd-center-detail" id="cmdCenterDetail">
+                Select any system component above to inspect related projects or stack capabilities.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section section--alt" id="skills">
+      <!-- Precision PCB Circuit Trace Watermark -->
+      <svg class="circuit-trace circuit-trace--tr" viewBox="0 0 260 160" fill="none" aria-hidden="true">
+        <path d="M260 24 H170 L142 52 H72 L48 28 H14" stroke="currentColor" stroke-width="1.25" />
+        <path d="M260 64 H195 L165 94 H105" stroke="currentColor" stroke-width="1.1" stroke-dasharray="4 4" />
+        <path d="M210 24 V112 L182 140 H128" stroke="currentColor" stroke-width="1.1" />
+        <circle cx="14" cy="28" r="3" fill="currentColor" />
+        <circle cx="105" cy="94" r="3" fill="currentColor" />
+        <circle cx="128" cy="140" r="3" fill="currentColor" />
+        <circle cx="210" cy="24" r="2.5" fill="currentColor" />
+        <circle class="circuit-signal" r="3" fill="#2563eb">
+          <animateMotion dur="4.2s" repeatCount="indefinite" path="M260 24 H170 L142 52 H72 L48 28 H14" />
+        </circle>
+      </svg>
+      <div class="section-container">
+        <div class="section-head reveal">
+          <span class="section-tag">&lt;02 // TECHNICAL CAPABILITIES&gt;</span>
+          <h2 class="section-title">Core Skills &amp; Technology Stack</h2>
+          <p class="section-subtitle">A balanced toolkit bridging robust enterprise backend development, responsive
+            frontend engineering, and modern applied AI.</p>
+        </div>
+
+        <!-- INTERACTIVE EVOLUTION PIPELINE -->
+        <div class="evolution-pipeline reveal" id="evolutionPipeline" aria-label="Engineering Evolution Timeline">
+          <div class="evo-header">
+            <div>
+              <span class="evo-tag">ENGINEERING EVOLUTION // 2022&ndash;PRESENT</span>
+              <h3 class="evo-title">Technical Progression &amp; Dependency Graph</h3>
+            </div>
+            <span class="evo-stage-badge" id="evoStageBadge">Stage 01 of 04</span>
+          </div>
+
+          <div class="evo-stages" role="tablist" aria-label="Evolution stages">
+            <button type="button" class="evo-stage-btn is-active" data-evo-stage="0" role="tab" aria-selected="true">
+              <span class="evo-st-num">01</span>
+              <span class="evo-st-name">Foundations</span>
+              <span class="evo-st-year">2022&ndash;2024</span>
+            </button>
+            <button type="button" class="evo-stage-btn" data-evo-stage="1" role="tab" aria-selected="false">
+              <span class="evo-st-num">02</span>
+              <span class="evo-st-name">Full-Stack</span>
+              <span class="evo-st-year">2024&ndash;2025</span>
+            </button>
+            <button type="button" class="evo-stage-btn" data-evo-stage="2" role="tab" aria-selected="false">
+              <span class="evo-st-num">03</span>
+              <span class="evo-st-name">Applied AI &amp; Security</span>
+              <span class="evo-st-year">2025&ndash;2026</span>
+            </button>
+            <button type="button" class="evo-stage-btn" data-evo-stage="3" role="tab" aria-selected="false">
+              <span class="evo-st-num">04</span>
+              <span class="evo-st-name">Enterprise Java</span>
+              <span class="evo-st-year">May 2026&ndash;Present</span>
+            </button>
+          </div>
+
+          <div class="evo-body" id="evoBody">
+            <div class="evo-meta-row">
+              <div>
+                <h4 class="evo-stage-heading" id="evoStageHeading">Stage 01: Foundations (2022&ndash;2024)</h4>
+                <p class="evo-stage-summary" id="evoStageSummary">Computer Science and Engineering &ndash; KTU</p>
+              </div>
+              <span class="evo-project-pill" id="evoProjectPill">Core CS Track</span>
+            </div>
+
+            <div class="evo-nodes-grid" id="evoNodesGrid"></div>
+
+            <div class="evo-dependency-bar" id="evoDependencyBar">
+              <span class="evo-dep-label">DEPENDENCY CHAIN</span>
+              <div class="evo-dep-chain" id="evoDepChain"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+
+          <!-- Card 1: Backend Engineering -->
+          <div class="skill-card spotlight-card reveal">
+            <div class="skill-card-top">
+              <div class="skill-card-icon">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </div>
+              <span class="skill-sys-id">SYS.01 // CORE</span>
+            </div>
+            <h3 class="skill-card-title">Backend &amp; Frameworks</h3>
+            <p class="skill-card-desc">Building resilient, secured, and scalable server-side APIs and authentication
+              flows.</p>
+            <ul class="skill-tags">
+              <li>Spring Boot</li>
+              <li>Spring MVC</li>
+              <li>Spring Security</li>
+              <li>Spring Data JPA</li>
+              <li>Hibernate</li>
+              <li>JDBC / Servlets</li>
+              <li>Node.js &amp; Express</li>
+              <li>REST APIs &amp; JWT</li>
+            </ul>
+          </div>
+
+          <!-- Card 2: AI & LLM Systems -->
+          <div class="skill-card skill-card--featured spotlight-card reveal">
+            <div class="skill-card-top">
+              <div class="skill-card-icon">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"></path>
+                  <path
+                    d="M12 6a6 6 0 0 0-6 6c0 1.66.67 3.16 1.76 4.24l1.42-1.42A4 4 0 0 1 8 12a4 4 0 0 1 8 0c0 1.1-.45 2.1-1.18 2.82l1.42 1.42A6 6 0 0 0 12 6z">
+                  </path>
+                  <circle cx="12" cy="12" r="2"></circle>
+                </svg>
+              </div>
+              <span class="skill-badge-hot">High Focus</span>
+            </div>
+            <h3 class="skill-card-title">AI &amp; LLM Applications</h3>
+            <p class="skill-card-desc">Creating intelligent, contextual AI workflows and agents with modern protocols.
+            </p>
+            <ul class="skill-tags">
+              <li>LLM API Integration</li>
+              <li>RAG Pipelines</li>
+              <li>Model Context Protocol (MCP)</li>
+              <li>Google Gemini API</li>
+              <li>NLP &amp; Prompt Engineering</li>
+              <li>FastAPI</li>
+            </ul>
+          </div>
+
+          <!-- Card 3: Frontend Development -->
+          <div class="skill-card spotlight-card reveal">
+            <div class="skill-card-top">
+              <div class="skill-card-icon">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <span class="skill-sys-id">SYS.03 // UI</span>
+            </div>
+            <h3 class="skill-card-title">Frontend Engineering</h3>
+            <p class="skill-card-desc">Developing clean, accessible, and reactive component-driven interfaces.</p>
+            <ul class="skill-tags">
+              <li>React.js</li>
+              <li>JavaScript (ES6+)</li>
+              <li>HTML5 &amp; CSS3</li>
+              <li>Tailwind CSS</li>
+              <li>Bootstrap</li>
+              <li>Vite</li>
+            </ul>
+          </div>
+
+          <!-- Card 4: Languages -->
+          <div class="skill-card spotlight-card reveal">
+            <div class="skill-card-top">
+              <div class="skill-card-icon">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <span class="skill-sys-id">SYS.04 // LANG</span>
+            </div>
+            <h3 class="skill-card-title">Languages &amp; Core CS</h3>
+            <p class="skill-card-desc">Strong object-oriented fundamentals, multithreading, Streams, and systems
+              thinking.</p>
+            <ul class="skill-tags">
+              <li>Java (Java 8+ / 17)</li>
+              <li>SQL</li>
+              <li>JavaScript (ES6+)</li>
+              <li>Python</li>
+              <li>C</li>
+              <li>DSA &amp; OOP</li>
+            </ul>
+          </div>
+
+          <!-- Card 5: Databases & Tools -->
+          <div class="skill-card spotlight-card reveal">
+            <div class="skill-card-top">
+              <div class="skill-card-icon">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <span class="skill-sys-id">SYS.05 // DATA</span>
+            </div>
+            <h3 class="skill-card-title">Databases &amp; Migrations</h3>
+            <p class="skill-card-desc">Relational &amp; NoSQL schema design, ACID transactions, indexing, and versioned
+              migrations.</p>
+            <ul class="skill-tags">
+              <li>MySQL</li>
+              <li>Oracle SQL</li>
+              <li>MongoDB</li>
+              <li>Flyway</li>
+              <li>Joins &amp; Indexes</li>
+              <li>ACID &amp; Transactions</li>
+            </ul>
+          </div>
+
+          <!-- Card 6: Testing & DevOps -->
+          <div class="skill-card spotlight-card reveal">
+            <div class="skill-card-top">
+              <div class="skill-card-icon">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </div>
+              <span class="skill-sys-id">SYS.06 // QA &amp; OPS</span>
+            </div>
+            <h3 class="skill-card-title">Testing, Tools &amp; Deployment</h3>
+            <p class="skill-card-desc">Software verification, containerized workflows, and full-stack cloud deployment.
+            </p>
+            <ul class="skill-tags">
+              <li>Manual &amp; Regression QA</li>
+              <li>JUnit &amp; Postman</li>
+              <li>SDLC / STLC</li>
+              <li>Docker &amp; Compose</li>
+              <li>Git, GitHub &amp; Maven</li>
+              <li>Render &amp; Vercel</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Interactive System Architecture Request Simulator -->
+        <div class="arch-pipeline reveal" id="archPipeline" aria-label="System Architecture Request Simulator">
+          <div class="arch-pipeline-header">
+            <div>
+              <span class="arch-label">SYSTEM ARCHITECTURE // REQUEST SIMULATOR</span>
+              <p class="arch-sim-sub" id="archSimSub">Interactive layer-by-layer trace &mdash; click any node or
+                simulate the full lifecycle.</p>
+            </div>
+            <div class="arch-controls">
+              <div class="arch-mode-tabs" role="tablist" aria-label="Request simulator mode">
+                <button type="button" class="arch-mode-btn is-active" data-arch-mode="java" role="tab"
+                  aria-selected="true">Mode A: Enterprise Java (HRMS)</button>
+                <button type="button" class="arch-mode-btn" data-arch-mode="ai" role="tab" aria-selected="false">Mode B:
+                  AI / RAG (Auto Legal)</button>
+              </div>
+              <button type="button" class="arch-sim-btn" id="simTraceBtn">&#9654; SIMULATE REQUEST</button>
+              <button type="button" class="arch-reset-btn" id="simResetBtn">Reset</button>
+            </div>
+          </div>
+
+          <div class="arch-sim-stage-wrap">
+            <svg class="arch-sim-svg" viewBox="0 0 1000 12" preserveAspectRatio="none" aria-hidden="true">
+              <line x1="20" y1="6" x2="980" y2="6" class="arch-svg-base"></line>
+              <line x1="20" y1="6" x2="980" y2="6" class="arch-svg-progress" id="archSimProgressLine"></line>
+              <circle cx="20" cy="6" r="4.5" class="arch-svg-packet" id="archSimPacket"></circle>
+            </svg>
+            <div class="arch-nodes" id="archSimNodes"></div>
+          </div>
+
+          <div class="arch-trace-log" id="archTraceLog" aria-live="polite">
+            <span class="trace-tag" id="archTraceBadge">READY</span>
+            <span id="archTraceText">Click &ldquo;SIMULATE REQUEST&rdquo; or select any architectural layer to inspect
+              its responsibility.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section" id="work">
+      <div class="section-container">
+
+        <div class="section-head section-head--spaced reveal">
+          <div>
+            <span class="section-tag">&lt;03 // SELECTED WORK&gt;</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Real-world applications spanning enterprise full-stack development, AI/LLM
+              systems, and predictive algorithms.</p>
+          </div>
+
+          <!-- Interactive Category Filter -->
+          <div class="project-filters" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All
+              (5)</button>
+            <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; LLMs
+              (3)</button>
+            <button type="button" class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full Stack
+              (1)</button>
+            <button type="button" class="filter-btn" data-filter="ml" role="tab" aria-selected="false">Machine Learning
+              (1)</button>
+          </div>
+        </div>
+
+        <!-- LIVE GITHUB ACTIVITY & PINNED TELEMETRY -->
+        <div class="github-telemetry-panel reveal" id="githubTelemetryPanel" aria-label="Live GitHub Activity">
+          <div class="gh-panel-head">
+            <div class="gh-panel-title-wrap">
+              <span class="gh-live-badge"><i class="gh-live-dot"></i>LIVE GITHUB API</span>
+              <h3 class="gh-panel-title">github.com/Abhishekk039</h3>
+            </div>
+            <div class="gh-profile-metrics" id="ghProfileMetrics">
+              <span class="gh-metric-pill" id="ghRepoCount">Repos: &mdash;</span>
+              <span class="gh-metric-pill" id="ghFollowerCount">Followers: &mdash;</span>
+              <a href="https://github.com/Abhishekk039" target="_blank" rel="noopener noreferrer"
+                class="gh-profile-link">View Profile &rarr;</a>
+            </div>
+          </div>
+
+          <div class="gh-pinned-grid" id="ghPinnedGrid">
+            <a href="https://github.com/Abhishekk039/Auto-legal-drafting-sysytem" target="_blank"
+              rel="noopener noreferrer" class="gh-repo-card" data-repo="Auto-legal-drafting-sysytem">
+              <div class="gh-repo-top">
+                <span class="gh-repo-name">Auto Legal Drafting System</span>
+                <span class="gh-repo-lang" data-gh-lang>MERN &bull; RAG</span>
+              </div>
+              <div class="gh-repo-meta">
+                <span data-gh-stars>&#9733; &mdash;</span>
+                <span data-gh-forks>&#9741; &mdash;</span>
+                <span class="gh-repo-updated" data-gh-updated>Syncing...</span>
+              </div>
+            </a>
+
+            <a href="https://github.com/Abhishekk039/Enterprise-HRMS" target="_blank" rel="noopener noreferrer"
+              class="gh-repo-card" data-repo="Enterprise-HRMS">
+              <div class="gh-repo-top">
+                <span class="gh-repo-name">Enterprise HRMS</span>
+                <span class="gh-repo-lang" data-gh-lang>Java &bull; Spring</span>
+              </div>
+              <div class="gh-repo-meta">
+                <span data-gh-stars>&#9733; &mdash;</span>
+                <span data-gh-forks>&#9741; &mdash;</span>
+                <span class="gh-repo-updated" data-gh-updated>Syncing...</span>
+              </div>
+            </a>
+
+            <a href="https://github.com/Abhishekk039/Class-Room-Analysis-" target="_blank" rel="noopener noreferrer"
+              class="gh-repo-card" data-repo="Class-Room-Analysis-">
+              <div class="gh-repo-top">
+                <span class="gh-repo-name">Classroom Voice Analytics</span>
+                <span class="gh-repo-lang" data-gh-lang>Python &bull; FastAPI</span>
+              </div>
+              <div class="gh-repo-meta">
+                <span data-gh-stars>&#9733; &mdash;</span>
+                <span data-gh-forks>&#9741; &mdash;</span>
+                <span class="gh-repo-updated" data-gh-updated>Syncing...</span>
+              </div>
+            </a>
+
+            <a href="https://github.com/Abhishekk039/MCP-Threat-Detection-System" target="_blank"
+              rel="noopener noreferrer" class="gh-repo-card" data-repo="MCP-Threat-Detection-System">
+              <div class="gh-repo-top">
+                <span class="gh-repo-name">MCP Threat Detection System</span>
+                <span class="gh-repo-lang" data-gh-lang>Python &bull; MCP</span>
+              </div>
+              <div class="gh-repo-meta">
+                <span data-gh-stars>&#9733; &mdash;</span>
+                <span data-gh-forks>&#9741; &mdash;</span>
+                <span class="gh-repo-updated" data-gh-updated>Syncing...</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="projects-container" id="projectsGrid">
+
+          <!-- PROJECT 1: Auto Legal Drafting System -->
+          <article class="project-card project-card--featured spotlight-card reveal" data-category="ai">
+            <div class="project-mockup">
+              <!-- Browser Mockup Window Header -->
+              <div class="mockup-header">
+                <div class="mockup-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mockup-url">
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                  <span>auto-legal.ai-workspace.io</span>
+                </div>
+                <div class="mockup-status">
+                  <span class="mockup-live-dot"></span><span>AI</span>
+                </div>
+              </div>
+
+              <!-- Project Media with Lightbox Trigger -->
+              <div class="project-media-wrapper lightbox-trigger" data-img="autolegal.png"
+                data-title="Auto Legal Drafting System"
+                data-desc="An AI-powered legal document drafting platform designed to automate complex legal document generation using intelligent language processing and structured workflows."
+                title="Click to view full screenshot">
+                <img src="autolegal.png" alt="Auto Legal Drafting System user interface" class="project-img"
+                  loading="lazy">
+                <div class="media-hover-overlay">
+                  <span class="overlay-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </span>
+                  <span>Inspect Full Preview</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-header-meta">
+                <span class="project-badge">Featured Project</span>
+                <span class="project-index">01</span>
+              </div>
+
+              <h3 class="project-heading">Auto Legal Drafting System</h3>
+              <p class="project-summary">
+                Full-stack MERN legal document platform powered by a RAG pipeline (embeddings + cosine similarity) and
+                Gemini API for context-aware drafting. Features JWT RBAC across User, Lawyer, and Admin roles with
+                lawyer verification and document review workflows.
+              </p>
+
+              <div class="project-specs">
+                <div class="spec-item"><span class="spec-k">ARCHITECTURE</span><span class="spec-v">MERN + RAG +
+                    Gemini</span></div>
+                <div class="spec-item"><span class="spec-k">SECURITY</span><span class="spec-v">JWT
+                    (User/Lawyer/Admin)</span></div>
+              </div>
+
+              <div class="project-tech-stack">
+                <span class="tech-chip">React</span>
+                <span class="tech-chip">Node.js &amp; Express</span>
+                <span class="tech-chip">MongoDB</span>
+                <span class="tech-chip">RAG (Embeddings)</span>
+                <span class="tech-chip">Gemini API</span>
+                <span class="tech-chip">JWT RBAC</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/Abhishekk039/Auto-legal-drafting-sysytem" target="_blank"
+                  rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  <span>Source Code</span>
+                </a>
+                <button type="button" class="btn btn-sm btn-outline btn-view-arch" data-arch="autolegal">
+                  <span>View Architecture</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: Enterprise HRMS -->
+          <article class="project-card spotlight-card reveal" data-category="fullstack">
+            <div class="project-mockup">
+              <div class="mockup-header">
+                <div class="mockup-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mockup-url">
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                  <span>hrms.enterprise.local</span>
+                </div>
+                <div class="mockup-status">
+                  <span class="mockup-live-dot"></span><span>API</span>
+                </div>
+              </div>
+
+              <div class="project-media-wrapper lightbox-trigger" data-img="hrms.png" data-title="Enterprise HRMS"
+                data-desc="A full-stack Human Resource Management System engineered with Java, Spring Boot, Spring Security, MySQL, and React for complete organizational employee governance."
+                title="Click to view full screenshot">
+                <img src="hrms.png" alt="Enterprise HRMS user interface dashboard" class="project-img" loading="lazy">
+                <div class="media-hover-overlay">
+                  <span class="overlay-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </span>
+                  <span>Inspect Full Preview</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-header-meta">
+                <span class="project-badge project-badge--blue">Full Stack Architecture</span>
+                <span class="project-index">02</span>
+              </div>
+
+              <h3 class="project-heading">HRMS &ndash; Human Resource Management System</h3>
+              <p class="project-summary">
+                A scalable enterprise HRMS backend built with Java 17, Spring Boot, and Spring Web, implementing RESTful
+                APIs for employee and HR operations. Uses Spring Data JPA &amp; Hibernate with MySQL, Spring Security
+                for authentication/authorization, and Flyway for version-controlled schema migrations.
+              </p>
+
+              <div class="project-specs">
+                <div class="spec-item"><span class="spec-k">CORE</span><span class="spec-v">Java 17 &bull; Spring
+                    Boot</span></div>
+                <div class="spec-item"><span class="spec-k">DB &amp; AUTH</span><span class="spec-v">MySQL + Flyway +
+                    Security</span></div>
+              </div>
+
+              <div class="project-tech-stack">
+                <span class="tech-chip">Java 17</span>
+                <span class="tech-chip">Spring Boot</span>
+                <span class="tech-chip">Spring Security</span>
+                <span class="tech-chip">Spring Data JPA</span>
+                <span class="tech-chip">Hibernate</span>
+                <span class="tech-chip">Flyway</span>
+                <span class="tech-chip">MySQL</span>
+                <span class="tech-chip">React</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/Abhishekk039/Enterprise-HRMS" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-sm btn-outline">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  <span>Repository</span>
+                </a>
+                <button type="button" class="btn btn-sm btn-outline btn-view-arch" data-arch="hrms">
+                  <span>View Architecture</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: Classroom Voice Analytics -->
+          <article class="project-card spotlight-card reveal" data-category="ai">
+            <div class="project-mockup">
+              <div class="mockup-header">
+                <div class="mockup-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mockup-url">
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                  <span>classroom-analytics.gemini.ai</span>
+                </div>
+                <div class="mockup-status">
+                  <span class="mockup-live-dot"></span><span>AI</span>
+                </div>
+              </div>
+
+              <div class="project-media-wrapper lightbox-trigger" data-img="classroom.png"
+                data-title="Classroom Voice Analytics"
+                data-desc="An AI-powered classroom voice analytics engine combining Python, FastAPI, and Google Gemini API to analyze classroom audio recordings and transcripts for pedagogical insights."
+                title="Click to view full screenshot">
+                <img src="classroom.png" alt="Classroom Voice Analytics analytics dashboard interface"
+                  class="project-img" loading="lazy">
+                <div class="media-hover-overlay">
+                  <span class="overlay-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </span>
+                  <span>Inspect Full Preview</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-header-meta">
+                <span class="project-badge project-badge--purple">Audio AI &amp; Gemini</span>
+                <span class="project-index">03</span>
+              </div>
+
+              <h3 class="project-heading">Classroom Voice Analytics</h3>
+              <p class="project-summary">
+                A FastAPI audio intelligence backend using FFmpeg (16 kHz mono preprocessing), Voice Activity Detection
+                with overlapping audio chunks, and a Faster-Whisper / Gemini transcription pipeline for teacher/student
+                speaker identification and participation analytics.
+              </p>
+
+              <div class="project-specs">
+                <div class="spec-item"><span class="spec-k">PREPROCESS</span><span class="spec-v">FFmpeg (16 kHz) +
+                    VAD</span></div>
+                <div class="spec-item"><span class="spec-k">PIPELINE</span><span class="spec-v">Faster-Whisper +
+                    Gemini</span></div>
+              </div>
+
+              <div class="project-tech-stack">
+                <span class="tech-chip">FastAPI</span>
+                <span class="tech-chip">FFmpeg</span>
+                <span class="tech-chip">VAD Chunking</span>
+                <span class="tech-chip">Faster-Whisper</span>
+                <span class="tech-chip">Google Gemini</span>
+                <span class="tech-chip">Speaker Analytics</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/Abhishekk039/Class-Room-Analysis-" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-sm btn-outline">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  <span>Repository</span>
+                </a>
+                <button type="button" class="btn btn-sm btn-outline btn-view-arch" data-arch="classroom">
+                  <span>View Architecture</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 4: Skinfluence -->
+          <article class="project-card project-card--featured spotlight-card reveal" data-category="ml">
+            <div class="project-mockup">
+              <div class="mockup-header">
+                <div class="mockup-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mockup-url">
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                  <span>skinfluence.analytics.app</span>
+                </div>
+                <div class="mockup-status">
+                  <span class="mockup-live-dot"></span><span>ML</span>
+                </div>
+              </div>
+
+              <div class="project-media-wrapper lightbox-trigger" data-img="skinfluence.png" data-title="Skinfluence"
+                data-desc="Machine-learning-based skin condition classifier and intelligent cosmetic product recommendation system built with Python and predictive algorithms."
+                title="Click to view full screenshot">
+                <img src="skinfluence.png" alt="Skinfluence machine learning application interface" class="project-img"
+                  loading="lazy">
+                <div class="media-hover-overlay">
+                  <span class="overlay-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </span>
+                  <span>Inspect Full Preview</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-header-meta">
+                <span class="project-badge project-badge--emerald">ML &amp; Recommendation</span>
+                <span class="project-index">04</span>
+              </div>
+
+              <h3 class="project-heading">Skinfluence</h3>
+              <p class="project-summary">
+                A predictive machine learning application that classifies skin attributes and conditions to recommend
+                curated cosmetic regimens and products. Implements tailored multi-factor recommendation models that
+                cross-reference user ingredient sensitivities and skin health indicators.
+              </p>
+
+              <div class="project-specs">
+                <div class="spec-item"><span class="spec-k">MODEL</span><span class="spec-v">Multi-Factor
+                    Classifier</span></div>
+                <div class="spec-item"><span class="spec-k">OUTPUT</span><span class="spec-v">Regimen Matching</span>
+                </div>
+              </div>
+
+              <div class="project-tech-stack">
+                <span class="tech-chip">Machine Learning</span>
+                <span class="tech-chip">Python</span>
+                <span class="tech-chip">Recommendation Engines</span>
+                <span class="tech-chip">Data Modeling</span>
+                <span class="tech-chip">Predictive Analytics</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/Abhishekk039/Skin-fluence" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-sm btn-outline">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  <span>Repository</span>
+                </a>
+                <button type="button" class="btn btn-sm btn-outline btn-view-arch" data-arch="skinfluence">
+                  <span>View Architecture</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 5: MCP Threat Detection System -->
+          <article class="project-card spotlight-card reveal" data-category="ai">
+            <div class="project-mockup">
+              <div class="mockup-header">
+                <div class="mockup-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="mockup-url">
+                  <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                  <span>mcp-threat-guard.security.internal</span>
+                </div>
+                <div class="mockup-status">
+                  <span class="mockup-live-dot"></span><span>MCP</span>
+                </div>
+              </div>
+
+              <div class="project-media-wrapper lightbox-trigger" data-img="mcp.png"
+                data-title="MCP Threat Detection System"
+                data-desc="AI-powered security investigation and automated threat analysis platform utilizing Model Context Protocol (MCP) and Python."
+                title="Click to view full screenshot">
+                <img src="mcp.png" alt="MCP Threat Detection System user interface dashboard" class="project-img"
+                  loading="lazy">
+                <div class="media-hover-overlay">
+                  <span class="overlay-icon">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="11" cy="11" r="8"></circle>
+                      <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                      <line x1="11" y1="8" x2="11" y2="14"></line>
+                      <line x1="8" y1="11" x2="14" y2="11"></line>
+                    </svg>
+                  </span>
+                  <span>Inspect Full Preview</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-details">
+              <div class="project-header-meta">
+                <span class="project-badge project-badge--red">Cybersecurity &amp; MCP</span>
+                <span class="project-index">05</span>
+              </div>
+
+              <h3 class="project-heading">MCP Threat Detection System</h3>
+              <p class="project-summary">
+                An AI-driven cybersecurity tool leveraging the Model Context Protocol (MCP) to provide contextual log
+                inspection, anomalous event alerting, and automated incident triage. Integrates specialized security
+                tools directly into LLM reasoning loops.
+              </p>
+
+              <div class="project-specs">
+                <div class="spec-item"><span class="spec-k">PROTOCOL</span><span class="spec-v">Anthropic MCP</span>
+                </div>
+                <div class="spec-item"><span class="spec-k">FOCUS</span><span class="spec-v">Automated Triage</span>
+                </div>
+              </div>
+
+              <div class="project-tech-stack">
+                <span class="tech-chip">Model Context Protocol (MCP)</span>
+                <span class="tech-chip">Cybersecurity</span>
+                <span class="tech-chip">LLMs</span>
+                <span class="tech-chip">Python</span>
+                <span class="tech-chip">Automated Triage</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/Abhishekk039/MCP-Threat-Detection-System" target="_blank"
+                  rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  <span>Repository</span>
+                </a>
+                <button type="button" class="btn btn-sm btn-outline btn-view-arch" data-arch="mcp">
+                  <span>View Architecture</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE, LEADERSHIP & EDUCATION -->
+    <section class="section section--alt" id="focus">
+      <!-- Precision PCB Circuit Trace Watermark -->
+      <svg class="circuit-trace circuit-trace--bl" viewBox="0 0 240 150" fill="none" aria-hidden="true">
+        <path d="M0 124 H84 L112 96 H178 L206 124 H232" stroke="currentColor" stroke-width="1.25" />
+        <path d="M0 82 H56 L82 56 H148" stroke="currentColor" stroke-width="1.1" stroke-dasharray="4 4" />
+        <circle cx="232" cy="124" r="3" fill="currentColor" />
+        <circle cx="148" cy="56" r="3" fill="currentColor" />
+        <circle class="circuit-signal" r="3" fill="#059669">
+          <animateMotion dur="4.6s" repeatCount="indefinite" path="M0 124 H84 L112 96 H178 L206 124 H232" />
+        </circle>
+      </svg>
+      <div class="section-container">
+        <div class="section-head reveal">
+          <span class="section-tag">&lt;04 // EXPERIENCE, LEADERSHIP &amp; EDUCATION&gt;</span>
+          <h2 class="section-title">Training, Credentials &amp; Engineering Focus</h2>
+          <p class="section-subtitle">Hands-on full-stack training in Bengaluru, university engineering foundation,
+            leadership roles, and verified credentials.</p>
+        </div>
+
+        <!-- Connected Vertical Timeline Spine (Experience + Education) -->
+        <div class="journey-timeline">
+          <div class="journey-spine" aria-hidden="true"></div>
+
+          <!-- Milestone 1: Active Training -->
+          <div class="journey-item">
+            <div class="journey-node journey-node--active" aria-hidden="true">
+              <span class="journey-node-ring"></span>
+              <span class="journey-node-dot"></span>
+            </div>
+
+            <div class="experience-card spotlight-card reveal">
+              <div class="exp-header">
+                <div>
+                  <span class="exp-badge">EXPERIENCE // STATUS: ACTIVE</span>
+                  <h3 class="exp-role">Java Full Stack Development Trainee</h3>
+                  <p class="exp-org">JSpiders, Marathahalli, Bangalore</p>
+                </div>
+                <div class="exp-meta">
+                  <div class="exp-status-row">
+                    <span class="status-badge status-badge--active"><i class="status-badge-dot"></i>Active</span>
+                    <span class="exp-date">May 21, 2026 &ndash; Present</span>
+                  </div>
+                  <div class="exp-metrics">
+                    <span class="exp-metric-chip">15+ Core Java Concepts</span>
+                    <span class="exp-metric-chip">5+ Full-Stack Technologies</span>
+                  </div>
+                </div>
+              </div>
+              <ul class="exp-bullets">
+                <li>Learned <strong>15+ core Java concepts</strong>, including OOP principles (encapsulation,
+                  inheritance, polymorphism, abstraction), the Collections Framework, multithreading, and the Java 8
+                  Stream API through structured hands-on training.</li>
+                <li>Built and unit-tested database-backed applications using <strong>5+ technologies</strong> (JDBC,
+                  Hibernate/JPA, Spring, JavaScript, and SQL), authoring test cases to validate functionality across the
+                  stack.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Milestone 2: Completed B.Tech Degree -->
+          <div class="journey-item">
+            <div class="journey-node journey-node--done" aria-hidden="true">
+              <span class="journey-node-dot"></span>
+            </div>
+
+            <div class="timeline-banner reveal">
+              <div class="timeline-content">
+                <div class="timeline-top-row">
+                  <span class="timeline-badge">Education &amp; Academic Foundation</span>
+                  <div class="exp-status-row">
+                    <span class="status-badge status-badge--done">Completed</span>
+                    <span class="timeline-year-pill">2022 &ndash; 2026</span>
+                  </div>
+                </div>
+                <h3 class="timeline-heading">B.Tech Computer Science and Engineering</h3>
+                <p class="timeline-sub">APJ Abdul Kalam Technological University &bull; Kerala</p>
+                <p class="timeline-details">
+                  Built a strong theoretical and applied foundation in software engineering, systems programming,
+                  relational databases, and applied artificial intelligence.
+                </p>
+                <div class="coursework-chips">
+                  <span class="course-chip">Data Structures &amp; Algorithms</span>
+                  <span class="course-chip">Object-Oriented Programming</span>
+                  <span class="course-chip">Database Systems (DBMS)</span>
+                  <span class="course-chip">Operating Systems</span>
+                  <span class="course-chip">Computer Networks</span>
+                  <span class="course-chip">Artificial Intelligence</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Leadership & Certifications 2-Column Grid -->
+        <div class="credentials-grid">
+          <div class="credential-card spotlight-card reveal">
+            <div class="cred-head">
+              <span class="cred-tag">LEADERSHIP &amp; COMMUNITY</span>
+              <span class="cred-code">LEAD.01</span>
+            </div>
+            <h3 class="cred-title">Leadership &amp; Additional Impact</h3>
+            <ul class="cred-list">
+              <li>
+                <strong>Project Leader</strong>
+                <span>Led two teams and delivered both a mini-project and a major project from planning to
+                  completion.</span>
+              </li>
+              <li>
+                <strong>Team Coordinator, IEDC Club</strong>
+                <span>Coordinated team activities, event promotions, and outreach programs under the Kerala Startup
+                  Mission.</span>
+              </li>
+              <li>
+                <strong>NSS Volunteer (2+ yrs) &amp; JRC Member (3 yrs)</strong>
+                <span>Contributed consistently to community service and humanitarian initiatives.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="credential-card spotlight-card reveal">
+            <div class="cred-head">
+              <span class="cred-tag">VERIFIED CREDENTIALS</span>
+              <span class="cred-code">CERT.03</span>
+            </div>
+            <h3 class="cred-title">Certifications</h3>
+            <div class="cert-list">
+              <button type="button" class="cert-item cert-card-btn" data-cert-issuer="IBM"
+                data-cert-title="Introduction to Software Engineering" data-cert-url="" data-cert-id="">
+                <span class="cert-issuer">IBM</span>
+                <div class="cert-info">
+                  <strong>Introduction to Software Engineering</strong>
+                  <span>Software lifecycle, architecture &amp; engineering fundamentals</span>
+                </div>
+                <span class="cert-action-pill">Verify &nearr;</span>
+              </button>
+              <button type="button" class="cert-item cert-card-btn" data-cert-issuer="JSpiders"
+                data-cert-title="Java Full Stack Development Training" data-cert-url="" data-cert-id="">
+                <span class="cert-issuer">JSpiders</span>
+                <div class="cert-info">
+                  <strong>Java Full Stack Development Training</strong>
+                  <span>Core Java, Spring, Hibernate/JPA, SQL &amp; Frontend</span>
+                </div>
+                <span class="cert-action-pill">Verify &nearr;</span>
+              </button>
+              <button type="button" class="cert-item cert-card-btn" data-cert-issuer="Udemy"
+                data-cert-title="Manual Testing" data-cert-url="" data-cert-id="">
+                <span class="cert-issuer">Udemy</span>
+                <div class="cert-info">
+                  <strong>Manual Testing</strong>
+                  <span>Test case design, functional, regression &amp; defect reporting</span>
+                </div>
+                <span class="cert-action-pill">Verify &nearr;</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="focus-grid">
+
+          <div class="focus-card spotlight-card reveal">
+            <div class="focus-icon-wrap">
+              <span class="focus-number">01</span>
+              <span class="focus-tag">BACKEND</span>
+            </div>
+            <h3 class="focus-title">Backend Architecture</h3>
+            <p class="focus-desc">Designing scalable RESTful APIs with Java 17, Spring Boot, Spring Security, Flyway
+              migrations, and performant MySQL &amp; MongoDB persistence.</p>
+          </div>
+
+          <div class="focus-card spotlight-card reveal">
+            <div class="focus-icon-wrap">
+              <span class="focus-number">02</span>
+              <span class="focus-tag">FRONTEND</span>
+            </div>
+            <h3 class="focus-title">Full-Stack Integration</h3>
+            <p class="focus-desc">Building responsive, component-driven user interfaces in React, Tailwind CSS, and Vite
+              integrated cleanly with backend services.</p>
+          </div>
+
+          <div class="focus-card spotlight-card reveal">
+            <div class="focus-icon-wrap">
+              <span class="focus-number">03</span>
+              <span class="focus-tag">AGENTIC AI</span>
+            </div>
+            <h3 class="focus-title">AI, RAG &amp; MCP</h3>
+            <p class="focus-desc">Implementing applied generative AI, retrieval-augmented generation (RAG), NLP
+              workflows, and Model Context Protocol integrations.</p>
+          </div>
+
+          <div class="focus-card spotlight-card reveal">
+            <div class="focus-icon-wrap">
+              <span class="focus-number">04</span>
+              <span class="focus-tag">QUALITY</span>
+            </div>
+            <h3 class="focus-title">Quality &amp; Testing</h3>
+            <p class="focus-desc">Rigorous verification covering JUnit, Postman API testing, SDLC/STLC discipline, and
+              functional &amp; regression test execution.</p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section section--contact" id="contact">
+      <div class="section-container">
+
+        <div class="contact-wrapper">
+          <div class="contact-header reveal">
+            <div class="contact-top-meta">
+              <span class="section-tag">&lt;05 // GET IN TOUCH&gt;</span>
+              <span class="live-clock-pill" id="liveClockPill" title="Local Time in India (IST)">
+                <span class="clock-dot"></span>
+                <span id="liveClockText">IST --:--</span>
+              </span>
+            </div>
+            <h2 class="contact-title">Let's build something exceptional together.</h2>
+            <p class="contact-lead">
+              Based in <strong>Bengaluru, India (Open to Relocation)</strong> and actively seeking software engineering,
+              Java full-stack, and AI developer opportunities. Feel free to reach out via email or connect below.
+            </p>
+          </div>
+
+          <div class="contact-cards-grid">
+
+            <!-- Email Card -->
+            <div class="contact-card spotlight-card reveal">
+              <div class="contact-card-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"
+                  aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-method">Direct Email</span>
+                <a href="mailto:moabhishek039@gmail.com" class="contact-link">moabhishek039@gmail.com</a>
+              </div>
+              <button type="button" class="btn-copy-card" data-copy="moabhishek039@gmail.com" title="Copy to clipboard">
+                Copy
+              </button>
+            </div>
+
+            <!-- LinkedIn Card -->
+            <a href="https://www.linkedin.com/in/abhishek-m-o/" target="_blank" rel="noopener noreferrer"
+              class="contact-card contact-card--link spotlight-card reveal">
+              <div class="contact-card-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                </svg>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-method">LinkedIn</span>
+                <span class="contact-link">linkedin.com/in/abhishek-m-o</span>
+              </div>
+              <span class="card-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <!-- GitHub Card -->
+            <a href="https://github.com/Abhishekk039" target="_blank" rel="noopener noreferrer"
+              class="contact-card contact-card--link spotlight-card reveal">
+              <div class="contact-card-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+              </div>
+              <div class="contact-card-info">
+                <span class="contact-method">GitHub Repositories</span>
+                <span class="contact-link">github.com/Abhishekk039</span>
+              </div>
+              <span class="card-arrow" aria-hidden="true">&rarr;</span>
+            </a>
+
+          </div>
+
+          <!-- MAILTO SMART COMPOSER -->
+          <div class="composer-card spotlight-card reveal" id="smartComposerCard">
+            <div class="composer-header">
+              <div>
+                <span class="composer-tag">&lt;MAILTO // SMART_COMPOSER&gt;</span>
+                <h3 class="composer-title">Draft a Direct Message</h3>
+              </div>
+              <div class="composer-presets" aria-label="Quick message templates">
+                <button type="button" class="preset-chip" data-preset="hiring">Hiring / SWE Role</button>
+                <button type="button" class="preset-chip" data-preset="project">Project / AI Collab</button>
+              </div>
+            </div>
+
+            <form class="composer-form" id="smartMailForm">
+              <div class="composer-grid">
+                <label class="composer-field">
+                  <span>Your Name</span>
+                  <input type="text" id="mailSenderName" placeholder="Recruiter / Engineer name" required>
+                </label>
+                <label class="composer-field">
+                  <span>Your Email</span>
+                  <input type="email" id="mailSenderEmail" placeholder="name@company.com" required>
+                </label>
+              </div>
+              <label class="composer-field">
+                <span>Subject</span>
+                <input type="text" id="mailSubject" placeholder="Software Engineering Opportunity — Abhishek M O"
+                  required>
+              </label>
+              <label class="composer-field">
+                <span>Message</span>
+                <textarea id="mailBody" rows="4"
+                  placeholder="Hi Abhishek, we reviewed your Java Full Stack &amp; AI portfolio and would love to connect regarding..."
+                  required></textarea>
+              </label>
+              <div class="composer-actions">
+                <button type="submit" class="btn btn-primary">
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"
+                    aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                  <span>Open in Email Client (mailto:)</span>
+                </button>
+                <button type="button" class="btn btn-outline" id="copyComposedBtn">
+                  <span>Copy Formatted Message</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SITE FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="footer-logo">&lt;AM/&gt;</span>
+        <div>
+          <p class="footer-title">Abhishek M O</p>
+          <p class="footer-role">Software Engineer &bull; AI Builder &bull; 2026</p>
+        </div>
+      </div>
+
+      <div class="footer-center">
+        <p class="footer-copy">&copy; 2026 Abhishek M O. Engineered with precision.</p>
+      </div>
+
+      <div class="footer-right">
+        <a href="https://github.com/Abhishekk039" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/abhishek-m-o/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:moabhishek039@gmail.com">Email</a>
+        <a href="#top" class="back-to-top" title="Scroll back to top">&uarr; Top</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- COMMAND PALETTE MODAL (Ctrl+K / Cmd+K) -->
+  <div class="cmd-modal" id="cmdModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-label="Quick Command Palette">
+    <div class="cmd-overlay" id="cmdOverlay"></div>
+    <div class="cmd-dialog">
+      <div class="cmd-search-bar">
+        <span class="cmd-prompt">&gt;_</span>
+        <input type="text" class="cmd-input" id="cmdInput" placeholder="Type a command or jump to section..."
+          autocomplete="off" aria-label="Search commands">
+        <kbd class="cmd-esc">ESC</kbd>
+      </div>
+      <div class="cmd-list" id="cmdList" role="listbox">
+        <button type="button" class="cmd-item is-selected" data-action="scroll" data-target="#top">
+          <span class="cmd-item-code">00</span>
+          <span class="cmd-item-title">Go to Overview / Hero</span>
+          <span class="cmd-item-hint">Section</span>
+        </button>
+        <button type="button" class="cmd-item" data-action="scroll" data-target="#about">
+          <span class="cmd-item-code">01</span>
+          <span class="cmd-item-title">Go to About Me</span>
+          <span class="cmd-item-hint">Section</span>
+        </button>
+        <button type="button" class="cmd-item" data-action="scroll" data-target="#skills">
+          <span class="cmd-item-code">02</span>
+          <span class="cmd-item-title">Go to Core Skills &amp; Architecture</span>
+          <span class="cmd-item-hint">Section</span>
+        </button>
+        <button type="button" class="cmd-item" data-action="scroll" data-target="#work">
+          <span class="cmd-item-code">03</span>
+          <span class="cmd-item-title">Go to Featured Projects</span>
+          <span class="cmd-item-hint">Section</span>
+        </button>
+        <button type="button" class="cmd-item" data-action="filter" data-target="ai">
+          <span class="cmd-item-code">AI</span>
+          <span class="cmd-item-title">Filter Projects: AI &amp; LLMs</span>
+          <span class="cmd-item-hint">Filter</span>
+        </button>
+        <button type="button" class="cmd-item" data-action="filter" data-target="fullstack">
+          <span class="cmd-item-code">FS</span>
+          <span class="cmd-item-title">Filter Projects: Full Stack</span>
+          <span class="cmd-item-hint">Filter</span>
+        </button>
+        <button type="button" class="cmd-item" data-action="scroll" data-target="#focus">
+          <span class="cmd-item-code">04</span>
+          <span class="cmd-item-title">Go to Experience, Leadership &amp; Education</span>
+          <span class="cmd-item-hint">Section</span>
+        </button>
+        <button type="button" class="cmd-item" data-action="scroll" data-target="#contact">
+          <span class="cmd-item-code">05</span>
+          <span class="cmd-item-title">Go to Contact</span>
+          <span class="cmd-item-hint">Section</span>
+        </button>
+        <button type="button" class="cmd-item" data-action="cli">
+          <span class="cmd-item-code">&gt;_</span>
+          <span class="cmd-item-title">Launch Interactive CLI Shell (cli.sh)</span>
+          <span class="cmd-item-hint">Terminal</span>
+        </button>
+        <button type="button" class="cmd-item" data-action="resume">
+          <span class="cmd-item-code">PDF</span>
+          <span class="cmd-item-title">View / Download Resume</span>
+          <span class="cmd-item-hint">Resume</span>
+        </button>
+        <button type="button" class="cmd-item" data-action="scroll" data-target="#smartComposerCard">
+          <span class="cmd-item-code">MSG</span>
+          <span class="cmd-item-title">Open Mailto Smart Composer</span>
+          <span class="cmd-item-hint">Contact</span>
+        </button>
+        <button type="button" class="cmd-item" data-action="copy-email">
+          <span class="cmd-item-code">@</span>
+          <span class="cmd-item-title">Copy Email Address (moabhishek039@gmail.com)</span>
+          <span class="cmd-item-hint">Action</span>
+        </button>
+        <button type="button" class="cmd-item" data-action="toggle-theme">
+          <span class="cmd-item-code">UI</span>
+          <span class="cmd-item-title">Toggle Light / Dark Theme</span>
+          <span class="cmd-item-hint">Theme</span>
+        </button>
+        <button type="button" class="cmd-item" data-action="link" data-target="https://github.com/Abhishekk039">
+          <span class="cmd-item-code">GH</span>
+          <span class="cmd-item-title">Open GitHub Profile</span>
+          <span class="cmd-item-hint">External</span>
+        </button>
+        <button type="button" class="cmd-item" data-action="link"
+          data-target="https://www.linkedin.com/in/abhishek-m-o/">
+          <span class="cmd-item-code">IN</span>
+          <span class="cmd-item-title">Open LinkedIn Profile</span>
+          <span class="cmd-item-hint">External</span>
+        </button>
+      </div>
+      <div class="cmd-footer">
+        <span><kbd>&uarr;</kbd> <kbd>&darr;</kbd> Navigate</span>
+        <span><kbd>Enter</kbd> Execute</span>
+        <span><kbd>Esc</kbd> Close</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SYSTEM ARCHITECTURE MODAL -->
+  <div class="arch-modal" id="archModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="archModalTitle">
+    <div class="arch-overlay" id="archOverlay"></div>
+    <div class="arch-dialog">
+      <div class="arch-modal-bar">
+        <div class="terminal-dots">
+          <span class="dot dot--red"></span>
+          <span class="dot dot--yellow"></span>
+          <span class="dot dot--green"></span>
+        </div>
+        <span class="arch-modal-tag" id="archModalTag">SYSTEM_ARCHITECTURE // BLUEPRINT</span>
+        <button type="button" class="arch-replay-btn" id="archReplayBtn">&#9654; Replay</button>
+        <button type="button" class="arch-replay-btn" id="archResetBtn">Reset</button>
+        <button type="button" class="arch-modal-close" id="archModalClose"
+          aria-label="Close architecture modal">&times;</button>
+      </div>
+      <div class="arch-modal-body">
+        <h3 class="arch-modal-title" id="archModalTitle"></h3>
+        <p class="arch-modal-subtitle" id="archModalSubtitle"></p>
+
+        <div class="arch-flow-wrap">
+          <svg class="arch-modal-svg" viewBox="0 0 1000 12" preserveAspectRatio="none" aria-hidden="true">
+            <line x1="20" y1="6" x2="980" y2="6" class="arch-svg-base"></line>
+            <line x1="20" y1="6" x2="980" y2="6" class="arch-svg-progress" id="archModalSvgProgress"></line>
+            <circle cx="20" cy="6" r="4.5" class="arch-svg-packet" id="archModalSvgPacket"></circle>
+          </svg>
+          <div class="arch-flow-strip" id="archFlowStrip"></div>
+        </div>
+
+        <div class="arch-details-list" id="archDetailsList"></div>
+
+        <div class="arch-modal-footer">
+          <div class="arch-stack-chips" id="archStackChips"></div>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary" id="archRepoLink">View
+            Repository &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESUME PREVIEW MODAL -->
+  <div class="resume-modal" id="resumeModal" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-labelledby="resumeModalTitle">
+    <div class="resume-overlay" id="resumeOverlay"></div>
+    <div class="resume-dialog">
+      <div class="resume-modal-bar">
+        <div class="resume-bar-left">
+          <span class="brand-badge">&lt;AM/&gt;</span>
+          <h3 class="resume-modal-title" id="resumeModalTitle">Abhishek M O &mdash; Resume</h3>
+        </div>
+        <div class="resume-bar-actions">
+          <a href="Abhishek.M_O.pdf" download="Abhishek_MO_Resume.pdf" class="btn btn-sm btn-primary"
+            id="modalDownloadResumeLink">
+            <span>Download PDF</span>
+          </a>
+          <button type="button" class="arch-modal-close" id="resumeModalClose"
+            aria-label="Close resume preview">&times;</button>
+        </div>
+      </div>
+      <div class="resume-modal-body">
+        <div class="resume-pdf-frame-wrap" id="resumePdfWrap" hidden>
+          <iframe src="" title="Abhishek M O Resume PDF" class="resume-pdf-frame" id="resumePdfFrame"></iframe>
+        </div>
+        <div class="resume-structured-fallback" id="resumeFallback">
+          <div class="resume-fallback-banner">
+            <span>Structured Portfolio Resume View</span>
+            <small id="resumePdfNotice">Place <code>Abhishek.M_O.pdf</code> beside <code>index.html</code> for inline
+              PDF view &bull; <a href="Abhishek.M_O.pdf" target="_blank" rel="noopener noreferrer"
+                class="gh-profile-link">Open PDF &nearr;</a></small>
+          </div>
+          <div class="resume-sheet">
+            <div class="rs-head">
+              <h4>ABHISHEK M O</h4>
+              <p>Bengaluru, India (Open to Relocation) &bull; moabhishek039@gmail.com &bull; github.com/Abhishekk039
+                &bull; linkedin.com/in/abhishek-m-o</p>
+            </div>
+            <div class="rs-section">
+              <h5>EXPERIENCE</h5>
+              <p><strong>Java Full Stack Development Trainee</strong> &mdash; JSpiders, Marathahalli, Bangalore (May 21,
+                2026 &ndash; Present)</p>
+              <ul>
+                <li>Learned 15+ core Java concepts (OOP, Collections Framework, Multithreading, Java 8 Stream API).</li>
+                <li>Built and unit-tested database-backed applications using 5+ technologies (JDBC, Hibernate/JPA,
+                  Spring, JavaScript, SQL).</li>
+              </ul>
+            </div>
+            <div class="rs-section">
+              <h5>EDUCATION</h5>
+              <p><strong>B.Tech Computer Science and Engineering</strong> &mdash; APJ Abdul Kalam Technological
+                University (2022&ndash;2026)</p>
+            </div>
+            <div class="rs-section">
+              <h5>CORE STACK &amp; PROJECTS</h5>
+              <ul>
+                <li><strong>Auto Legal Drafting System:</strong> MERN (React, Node.js, Express, MongoDB), RAG
+                  (Embeddings + Cosine Similarity), Gemini API, JWT RBAC.</li>
+                <li><strong>Enterprise HRMS:</strong> Java 17, Spring Boot, Spring Security, Spring Data JPA, MySQL +
+                  Flyway, React Dashboard.</li>
+                <li><strong>Classroom Voice Analytics:</strong> FastAPI, FFmpeg (16 kHz mono), VAD chunking,
+                  Faster-Whisper / Gemini pipeline.</li>
+                <li><strong>Skinfluence &amp; MCP Threat Detection System:</strong> Python ML recommendation system
+                  &amp; Anthropic MCP security triage tooling.</li>
+              </ul>
+            </div>
+            <div class="rs-section">
+              <h5>CERTIFICATIONS</h5>
+              <p>IBM (Introduction to Software Engineering) &bull; JSpiders (Java Full Stack Development Training)
+                &bull; Udemy (Manual Testing)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULLSCREEN LIGHTBOX MODAL -->
+  <div class="lightbox-modal" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-overlay" id="lightboxOverlay"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose"
+        aria-label="Close screenshot preview">&times;</button>
+      <div class="lightbox-window-bar">
+        <span class="lightbox-dot dot--red"></span>
+        <span class="lightbox-dot dot--yellow"></span>
+        <span class="lightbox-dot dot--green"></span>
+        <span class="lightbox-url" id="lightboxUrl">project-preview.png</span>
+      </div>
+      <div class="lightbox-img-box">
+        <img src="" alt="Full resolution project screenshot" id="lightboxImg">
+      </div>
+      <div class="lightbox-meta">
+        <h3 class="lightbox-title" id="lightboxTitle"></h3>
+        <p class="lightbox-desc" id="lightboxDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast-notification" id="toastNotification" aria-live="polite">
+    <span class="toast-icon">&#10003;</span>
+    <span class="toast-message" id="toastMessage">Email copied to clipboard!</span>
+  </div>
+
+  <!-- FLOATING BACK TO TOP BUTTON -->
+  <button type="button" class="floating-top-btn" id="floatingTopBtn" aria-label="Back to top" title="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5"
+      stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
